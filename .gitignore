@@ -1,0 +1,10 @@
+# working files, not part of the analysis
+scratch/
+
+# Power BI working file
+*.pbix
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store

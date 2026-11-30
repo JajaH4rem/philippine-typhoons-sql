@@ -1,0 +1,46 @@
+month_num,month,region,storms
+1,January,Mindanao,4
+1,January,South Luzon,2
+1,January,Visayas,10
+2,February,Mindanao,7
+2,February,North Luzon,2
+2,February,Visayas,3
+3,March,Mindanao,6
+3,March,South Luzon,3
+3,March,Visayas,7
+4,April,Mindanao,5
+4,April,North Luzon,3
+4,April,South Luzon,6
+4,April,Visayas,11
+5,May,Mindanao,3
+5,May,North Luzon,28
+5,May,South Luzon,10
+5,May,Visayas,7
+6,June,Mindanao,4
+6,June,North Luzon,58
+6,June,South Luzon,9
+6,June,Visayas,10
+7,July,Mindanao,2
+7,July,North Luzon,122
+7,July,South Luzon,19
+7,July,Visayas,9
+8,August,Mindanao,1
+8,August,North Luzon,149
+8,August,South Luzon,9
+8,August,Visayas,11
+9,September,Mindanao,3
+9,September,North Luzon,124
+9,September,South Luzon,20
+9,September,Visayas,9
+10,October,Mindanao,8
+10,October,North Luzon,81
+10,October,South Luzon,26
+10,October,Visayas,22
+11,November,Mindanao,18
+11,November,North Luzon,24
+11,November,South Luzon,29
+11,November,Visayas,26
+12,December,Mindanao,11
+12,December,North Luzon,10
+12,December,South Luzon,14
+12,December,Visayas,24

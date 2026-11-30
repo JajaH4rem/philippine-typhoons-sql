@@ -1,0 +1,970 @@
+name,year,month,month_num,wind_kts,pressure_mb,strength,region
+UNNAMED,1980,March,3,,,unknown,Visayas
+DOM,1980,May,5,85,960,typhoon,North Luzon
+GEORGIA,1980,May,5,55,980,tropical storm,North Luzon
+FORREST,1980,May,5,55,992,tropical storm,South Luzon
+HERBERT,1980,June,6,35,996,tropical storm,Visayas
+UNNAMED,1980,June,6,,,unknown,Visayas
+IDA,1980,July,7,70,980,typhoon,North Luzon
+UNNAMED,1980,July,7,,,unknown,South Luzon
+JOE,1980,July,7,85,940,typhoon,North Luzon
+KIM,1980,July,7,100,910,super typhoon,South Luzon
+UNNAMED,1980,August,8,,,unknown,Visayas
+NORRIS,1980,August,8,95,945,typhoon,North Luzon
+UNNAMED,1980,August,8,,,unknown,North Luzon
+UNNAMED,1980,August,8,,,unknown,Visayas
+ORCHID,1980,September,9,65,965,typhoon,North Luzon
+PERCY,1980,September,9,100,915,super typhoon,North Luzon
+WYNNE,1980,October,10,110,900,super typhoon,North Luzon
+CARY,1980,October,10,40,996,tropical storm,North Luzon
+BETTY,1980,November,11,100,925,super typhoon,South Luzon
+UNNAMED,1980,November,11,,,unknown,Mindanao
+ED,1980,December,12,45,990,tropical storm,South Luzon
+IKE,1981,June,6,60,965,tropical storm,North Luzon
+JUNE,1981,June,6,70,965,typhoon,North Luzon
+KELLY,1981,June,6,55,980,tropical storm,South Luzon
+LYNN,1981,July,7,55,990,tropical storm,South Luzon
+MAURY,1981,July,7,50,985,tropical storm,North Luzon
+NINA,1981,July,7,,998,unknown,North Luzon
+UNNAMED,1981,August,8,,,unknown,North Luzon
+ROY,1981,August,8,45,985,tropical storm,North Luzon
+WARREN,1981,August,8,,,unknown,South Luzon
+THAD,1981,August,8,70,960,typhoon,North Luzon
+AGNES,1981,August,8,80,955,typhoon,North Luzon
+CLARA,1981,September,9,100,925,super typhoon,North Luzon
+UNNAMED,1981,September,9,,,unknown,South Luzon
+ELSIE,1981,September,9,120,895,super typhoon,North Luzon
+UNNAMED,1981,October,10,,,unknown,North Luzon
+FABIAN,1981,October,10,,1000,unknown,Mindanao
+GAY,1981,October,10,85,950,typhoon,North Luzon
+UNNAMED,1981,November,11,,,unknown,Mindanao
+HAZEN,1981,November,11,70,975,typhoon,South Luzon
+IRMA,1981,November,11,110,905,super typhoon,South Luzon
+JEFF,1981,November,11,,1002,unknown,South Luzon
+KIT,1981,December,12,90,950,typhoon,North Luzon
+LEE,1981,December,12,80,950,typhoon,Visayas
+MAMIE,1982,March,3,50,990,tropical storm,Mindanao
+NELSON,1982,March,3,100,935,super typhoon,Visayas
+PAT,1982,May,5,90,945,typhoon,North Luzon
+TESS:VAL,1982,June,6,40,985,tropical storm,North Luzon
+SKIP,1982,June,6,40,998,tropical storm,North Luzon
+WINONA,1982,July,7,50,985,tropical storm,South Luzon
+ANDY,1982,July,7,100,930,super typhoon,North Luzon
+CECIL,1982,August,8,110,920,super typhoon,North Luzon
+DOT,1982,August,8,80,970,typhoon,South Luzon
+FAYE,1982,August,8,80,960,typhoon,Visayas
+ELLIS,1982,August,8,100,915,super typhoon,North Luzon
+HOPE,1982,September,9,40,994,tropical storm,North Luzon
+IRVING,1982,September,9,55,965,tropical storm,South Luzon
+JUDY,1982,September,9,80,955,typhoon,North Luzon
+KEN,1982,September,9,95,940,typhoon,North Luzon
+NANCY,1982,October,10,100,935,super typhoon,North Luzon
+UNNAMED,1982,October,10,,,unknown,North Luzon
+UNNAMED,1982,October,10,,,unknown,North Luzon
+PAMELA,1982,December,12,75,960,typhoon,North Luzon
+ROGER,1982,December,12,60,980,tropical storm,South Luzon
+SARAH,1983,June,6,,,unknown,Mindanao
+TIP,1983,July,7,65,975,typhoon,South Luzon
+VERA,1983,July,7,70,975,typhoon,Visayas
+WAYNE,1983,July,7,110,920,super typhoon,North Luzon
+ABBY,1983,August,8,120,895,super typhoon,North Luzon
+CARMEN,1983,August,8,40,992,tropical storm,North Luzon
+DOM,1983,August,8,35,998,tropical storm,North Luzon
+ELLEN,1983,September,9,110,925,super typhoon,North Luzon
+FORREST,1983,September,9,110,885,super typhoon,North Luzon
+GEORGIA,1983,September,9,,1000,unknown,North Luzon
+UNNAMED,1983,September,9,,,unknown,South Luzon
+HERBERT,1983,October,10,,1004,unknown,Mindanao
+JOE,1983,October,10,50,985,tropical storm,North Luzon
+IDA,1983,October,10,60,985,tropical storm,North Luzon
+KIM,1983,October,10,,,unknown,Visayas
+LEX,1983,October,10,40,996,tropical storm,North Luzon
+UNNAMED,1983,October,10,,,unknown,Visayas
+MARGE,1983,November,11,110,895,super typhoon,North Luzon
+ORCHID,1983,November,11,110,930,super typhoon,North Luzon
+PERCY,1983,November,11,,1004,unknown,Mindanao
+RUTH,1983,November,11,50,992,tropical storm,North Luzon
+SPERRY,1983,December,12,45,996,tropical storm,North Luzon
+THELMA,1983,December,12,55,990,tropical storm,South Luzon
+UNNAMED,1983,December,12,,,unknown,Mindanao
+VERNON,1984,June,6,,,unknown,Visayas
+WYNNE,1984,June,6,55,980,tropical storm,North Luzon
+ALEX,1984,June,6,80,960,typhoon,North Luzon
+BETTY,1984,July,7,45,992,tropical storm,North Luzon
+FREDA,1984,August,8,50,985,tropical storm,North Luzon
+UNNAMED,1984,August,8,,,unknown,North Luzon
+UNNAMED,1984,August,8,,,unknown,Visayas
+UNNAMED,1984,August,8,,,unknown,North Luzon
+GERALD,1984,August,8,55,980,tropical storm,North Luzon
+HOLLY,1984,August,8,65,970,typhoon,North Luzon
+UNNAMED,1984,August,8,,,unknown,North Luzon
+JUNE,1984,August,8,65,985,typhoon,North Luzon
+IKE,1984,August,8,90,950,typhoon,Visayas
+LYNN,1984,September,9,,1000,unknown,North Luzon
+SUSAN,1984,October,10,,1004,unknown,Visayas
+WARREN,1984,October,10,60,975,tropical storm,South Luzon
+UNNAMED,1984,October,10,,,unknown,North Luzon
+VANESSA,1984,October,10,120,880,super typhoon,South Luzon
+AGNES,1984,November,11,105,925,super typhoon,Visayas
+BILL,1984,November,11,100,910,super typhoon,South Luzon
+CLARA,1984,November,11,90,940,typhoon,Visayas
+DOYLE,1984,December,12,100,940,super typhoon,North Luzon
+FABIAN,1985,January,1,50,990,tropical storm,Visayas
+FABIAN,1985,January,1,,,unknown,Visayas
+UNNAMED,1985,April,4,,,unknown,Visayas
+GAY,1985,May,5,80,950,typhoon,North Luzon
+UNNAMED,1985,June,6,,,unknown,North Luzon
+HAL,1985,June,6,80,960,typhoon,North Luzon
+IRMA,1985,June,6,75,960,typhoon,North Luzon
+UNNAMED,1985,June,6,,,unknown,North Luzon
+UNNAMED,1985,July,7,,,unknown,Visayas
+JEFF,1985,July,7,55,980,tropical storm,North Luzon
+LEE,1985,August,8,35,990,tropical storm,North Luzon
+MAMIE,1985,August,8,,1000,unknown,North Luzon
+UNNAMED,1985,August,8,,,unknown,North Luzon
+NELSON,1985,August,8,80,960,typhoon,North Luzon
+PAT,1985,August,8,65,970,typhoon,North Luzon
+RUBY,1985,August,8,,,unknown,North Luzon
+TESS,1985,August,8,60,980,tropical storm,South Luzon
+VAL,1985,September,9,45,996,tropical storm,North Luzon
+WINONA,1985,September,9,,1006,unknown,South Luzon
+ANDY,1985,September,9,,1006,unknown,Mindanao
+ANDY,1985,September,9,40,1000,tropical storm,North Luzon
+BRENDAN,1985,September,9,85,955,typhoon,North Luzon
+CECIL,1985,October,10,60,980,tropical storm,Visayas
+UNNAMED,1985,October,10,,,unknown,Mindanao
+DOT,1985,October,10,120,895,super typhoon,South Luzon
+FAYE,1985,October,10,75,965,typhoon,North Luzon
+ELLIS,1985,October,10,,1006,unknown,Visayas
+IRVING,1985,December,12,,1004,unknown,Mindanao
+HOPE,1985,December,12,90,950,typhoon,South Luzon
+JUDY,1986,February,2,70,970,typhoon,North Luzon
+UNNAMED,1986,April,4,,,unknown,Mindanao
+KEN,1986,May,5,,1002,unknown,Visayas
+MAC,1986,May,5,40,992,tropical storm,North Luzon
+NANCY,1986,June,6,70,955,typhoon,North Luzon
+OWEN,1986,June,6,45,985,tropical storm,North Luzon
+PEGGY,1986,July,7,110,900,super typhoon,North Luzon
+ROGER,1986,July,7,65,960,typhoon,North Luzon
+UNNAMED,1986,July,7,,,unknown,North Luzon
+SARAH,1986,July,7,55,985,tropical storm,North Luzon
+VERA,1986,August,8,80,950,typhoon,North Luzon
+WAYNE,1986,August,8,75,955,typhoon,North Luzon
+UNNAMED,1986,August,8,,,unknown,North Luzon
+ABBY,1986,September,9,85,945,typhoon,North Luzon
+DOM,1986,October,10,40,998,tropical storm,South Luzon
+ELLEN,1986,October,10,70,965,typhoon,North Luzon
+GEORGIA,1986,October,10,45,992,tropical storm,Visayas
+HERBERT,1986,November,11,55,985,tropical storm,South Luzon
+IDA,1986,November,11,50,990,tropical storm,Visayas
+JOE,1986,November,11,85,940,typhoon,North Luzon
+UNNAMED,1986,November,11,,,unknown,Mindanao
+KIM,1986,December,12,90,940,typhoon,North Luzon
+MARGE,1986,December,12,85,950,typhoon,Visayas
+NORRIS,1986,December,12,60,980,tropical storm,Visayas
+ORCHID,1987,January,1,75,975,typhoon,Visayas
+PERCY,1987,April,4,,1008,unknown,South Luzon
+RUTH,1987,June,6,,998,unknown,North Luzon
+UNNAMED,1987,June,6,,,unknown,North Luzon
+SPERRY,1987,June,6,65,980,typhoon,South Luzon
+THELMA,1987,July,7,100,915,super typhoon,North Luzon
+VERNON,1987,July,7,60,985,tropical storm,North Luzon
+ALEX,1987,July,7,65,970,typhoon,North Luzon
+WYNNE,1987,July,7,100,925,super typhoon,North Luzon
+BETTY,1987,August,8,110,890,super typhoon,Visayas
+CARY,1987,August,8,75,960,typhoon,North Luzon
+DINAH,1987,August,8,100,915,super typhoon,North Luzon
+GERALD,1987,September,9,80,950,typhoon,North Luzon
+UNNAMED,1987,September,9,,,unknown,North Luzon
+KELLY,1987,October,10,75,955,typhoon,North Luzon
+LYNN,1987,October,10,95,925,typhoon,North Luzon
+MAURY,1987,November,11,35,1002,tropical storm,South Luzon
+OGDEN,1987,November,11,,,unknown,South Luzon
+NINA,1987,November,11,90,930,typhoon,Visayas
+PHYLLIS,1987,December,12,75,960,typhoon,Visayas
+ROY,1988,January,1,85,940,typhoon,Visayas
+SUSAN,1988,May,5,65,970,typhoon,North Luzon
+UNNAMED,1988,June,6,35,1000,tropical storm,North Luzon
+THAD,1988,June,6,70,970,typhoon,North Luzon
+VANESSA,1988,June,6,55,990,tropical storm,Visayas
+UNNAMED,1988,July,7,,,unknown,North Luzon
+WARREN,1988,July,7,90,940,typhoon,North Luzon
+UNNAMED,1988,July,7,,,unknown,North Luzon
+UNNAMED,1988,July,7,,,unknown,North Luzon
+BILL,1988,August,8,35,996,tropical storm,North Luzon
+UNNAMED,1988,August,8,,1004,unknown,North Luzon
+JEFF,1988,September,9,,998,unknown,South Luzon
+KIT,1988,September,9,55,980,tropical storm,North Luzon
+MAMIE,1988,September,9,40,996,tropical storm,North Luzon
+LEE,1988,September,9,50,990,tropical storm,North Luzon
+UNNAMED,1988,September,9,,,unknown,North Luzon
+NELSON,1988,October,10,100,915,super typhoon,North Luzon
+UNNAMED,1988,October,10,35,998,tropical storm,South Luzon
+ODESSA,1988,October,10,70,965,typhoon,North Luzon
+UNNAMED,1988,October,10,,,unknown,South Luzon
+PAT,1988,October,10,50,985,tropical storm,North Luzon
+RUBY,1988,October,10,75,950,typhoon,South Luzon
+UNNAMED,1988,November,11,,,unknown,South Luzon
+TESS,1988,November,11,50,990,tropical storm,Visayas
+SKIP,1988,November,11,80,950,typhoon,Visayas
+VAL,1988,December,12,45,992,tropical storm,South Luzon
+WINONA,1989,January,1,,1004,unknown,South Luzon
+UNNAMED,1989,January,1,,,unknown,Visayas
+BRENDA,1989,May,5,60,975,tropical storm,North Luzon
+DOT,1989,June,6,70,965,typhoon,North Luzon
+ELLIS,1989,June,6,40,990,tropical storm,North Luzon
+FAYE,1989,July,7,55,980,tropical storm,North Luzon
+GORDON,1989,July,7,100,915,super typhoon,North Luzon
+HOPE,1989,July,7,45,990,tropical storm,North Luzon
+IRVING,1989,July,7,40,994,tropical storm,South Luzon
+UNNAMED,1989,July,7,,,unknown,North Luzon
+KEN:LOLA,1989,July,7,40,992,tropical storm,North Luzon
+UNNAMED,1989,August,8,,,unknown,North Luzon
+UNNAMED,1989,August,8,,,unknown,North Luzon
+ROGER,1989,August,8,40,994,tropical storm,North Luzon
+SARAH,1989,September,9,80,950,typhoon,North Luzon
+VERA,1989,September,9,55,980,tropical storm,North Luzon
+WAYNE,1989,September,9,40,996,tropical storm,North Luzon
+BRIAN,1989,September,9,35,998,tropical storm,North Luzon
+ANGELA,1989,October,10,95,925,typhoon,North Luzon
+DAN,1989,October,10,65,970,typhoon,Visayas
+ELSIE,1989,October,10,100,915,super typhoon,North Luzon
+HUNT,1989,November,11,75,960,typhoon,South Luzon
+IRMA,1989,November,11,95,925,typhoon,South Luzon
+UNNAMED,1989,December,12,,,unknown,South Luzon
+LEWIS,1990,May,5,,,unknown,North Luzon
+MARIAN,1990,May,5,65,970,typhoon,North Luzon
+UNNAMED,1990,May,5,,,unknown,Visayas
+NATHAN,1990,June,6,,998,unknown,Mindanao
+OFELIA,1990,June,6,65,970,typhoon,North Luzon
+PERCY,1990,June,6,80,950,typhoon,Visayas
+ROBYN,1990,July,7,45,992,tropical storm,North Luzon
+TASHA,1990,July,7,55,980,tropical storm,North Luzon
+VERNON,1990,July,7,,1002,unknown,North Luzon
+YANCY,1990,August,8,80,950,typhoon,North Luzon
+BECKY,1990,August,8,65,970,typhoon,North Luzon
+ABE,1990,August,8,75,955,typhoon,North Luzon
+CECIL,1990,September,9,,,unknown,North Luzon
+DOT,1990,September,9,75,960,typhoon,North Luzon
+DOT,1990,September,9,,,unknown,North Luzon
+ED,1990,September,9,70,965,typhoon,North Luzon
+FLO,1990,September,9,120,890,super typhoon,North Luzon
+GENE,1990,September,9,70,965,typhoon,North Luzon
+IRA,1990,September,9,,,unknown,Visayas
+HATTIE,1990,October,10,80,950,typhoon,North Luzon
+JEANA,1990,October,10,,,unknown,South Luzon
+LOLA,1990,October,10,,,unknown,South Luzon
+NELL,1990,November,11,,,unknown,Visayas
+MIKE,1990,November,11,100,915,super typhoon,Mindanao
+PAGE,1990,November,11,105,910,super typhoon,South Luzon
+OWEN,1990,December,12,,1002,unknown,South Luzon
+SHARON,1991,March,3,50,985,tropical storm,Mindanao
+VANESSA,1991,April,4,40,996,tropical storm,Visayas
+WALT,1991,May,5,100,915,super typhoon,South Luzon
+YUNYA,1991,June,6,80,950,typhoon,South Luzon
+ZEKE,1991,July,7,50,990,tropical storm,South Luzon
+AMY,1991,July,7,95,930,typhoon,North Luzon
+BRENDAN,1991,July,7,60,980,tropical storm,North Luzon
+CAITLIN,1991,July,7,75,950,typhoon,North Luzon
+FRED,1991,August,8,65,970,typhoon,North Luzon
+ELLIE,1991,August,8,50,980,tropical storm,North Luzon
+HARRY,1991,August,8,,1000,unknown,North Luzon
+JOEL,1991,September,9,45,985,tropical storm,North Luzon
+KINNA,1991,September,9,60,975,tropical storm,North Luzon
+NAT,1991,September,9,80,950,typhoon,North Luzon
+LUKE,1991,September,9,50,985,tropical storm,North Luzon
+MIREILLE,1991,September,9,100,925,super typhoon,North Luzon
+ORCHID,1991,October,10,95,930,typhoon,North Luzon
+RUTH,1991,October,10,115,895,super typhoon,South Luzon
+UNNAMED,1991,November,11,,,unknown,Visayas
+THELMA,1991,November,11,40,992,tropical storm,Visayas
+SETH,1991,November,11,95,930,typhoon,North Luzon
+WILDA,1991,November,11,45,992,tropical storm,South Luzon
+CHUCK,1992,June,6,40,992,tropical storm,South Luzon
+BOBBIE,1992,June,6,90,940,typhoon,North Luzon
+DEANNA,1992,June,6,,,unknown,Visayas
+ELI,1992,July,7,70,965,typhoon,South Luzon
+FAYE,1992,July,7,,1004,unknown,Visayas
+GARY,1992,July,7,45,992,tropical storm,North Luzon
+IRVING,1992,July,7,,1000,unknown,North Luzon
+JANIS,1992,August,8,95,935,typhoon,North Luzon
+LOIS,1992,August,8,,1000,unknown,South Luzon
+MARK,1992,August,8,45,990,tropical storm,North Luzon
+POLLY,1992,August,8,55,975,tropical storm,North Luzon
+POLLY,1992,August,8,,,unknown,North Luzon
+OMAR,1992,August,8,90,935,typhoon,North Luzon
+UNNAMED,1992,September,9,,,unknown,South Luzon
+TED,1992,September,9,50,985,tropical storm,North Luzon
+YVETTE,1992,October,10,100,915,super typhoon,North Luzon
+ANGELA,1992,October,10,65,970,typhoon,Visayas
+COLLEEN,1992,October,10,55,980,tropical storm,South Luzon
+ELSIE,1992,November,11,100,915,super typhoon,North Luzon
+FORREST,1992,November,11,,,unknown,Visayas
+GAY,1992,November,11,90,935,typhoon,North Luzon
+UNNAMED,1993,February,2,,,unknown,Mindanao
+UNNAMED,1993,April,4,,,unknown,Mindanao
+UNNAMED,1993,April,4,,,unknown,Mindanao
+UNNAMED,1993,June,6,,,unknown,Mindanao
+KORYN,1993,June,6,105,905,super typhoon,South Luzon
+LEWIS,1993,July,7,45,990,tropical storm,North Luzon
+MARIAN,1993,July,7,,,unknown,Visayas
+PERCY,1993,July,7,40,992,tropical storm,North Luzon
+OFELIA,1993,July,7,40,998,tropical storm,North Luzon
+ROBYN,1993,August,8,85,945,typhoon,North Luzon
+STEVE,1993,August,8,50,985,tropical storm,North Luzon
+TASHA,1993,August,8,55,980,tropical storm,North Luzon
+WINONA,1993,August,8,40,990,tropical storm,South Luzon
+YANCY,1993,August,8,90,935,typhoon,North Luzon
+ZOLA,1993,September,9,45,990,tropical storm,North Luzon
+ABE,1993,September,9,85,945,typhoon,North Luzon
+BECKY,1993,September,9,55,980,tropical storm,North Luzon
+DOT,1993,September,9,,1004,unknown,Visayas
+FLO,1993,September,9,65,970,typhoon,North Luzon
+ED,1993,October,10,100,915,super typhoon,North Luzon
+UNNAMED,1993,October,10,,,unknown,Visayas
+GENE,1993,October,10,35,998,tropical storm,North Luzon
+IRA,1993,October,10,80,950,typhoon,South Luzon
+UNNAMED,1993,November,11,,,unknown,Mindanao
+KYLE,1993,November,11,50,985,tropical storm,Visayas
+LOLA,1993,December,12,80,955,typhoon,South Luzon
+MANNY,1993,December,12,75,955,typhoon,South Luzon
+NELL,1993,December,12,60,975,tropical storm,Visayas
+UNNAMED,1994,January,1,,,unknown,Visayas
+OWEN,1994,March,3,60,980,tropical storm,Visayas
+PAGE,1994,May,5,40,994,tropical storm,South Luzon
+UNNAMED,1994,May,5,,,unknown,Mindanao
+RUSS,1994,June,6,50,985,tropical storm,North Luzon
+SHARON,1994,June,6,35,1000,tropical storm,North Luzon
+UNNAMED,1994,June,6,,,unknown,North Luzon
+TIM,1994,July,7,95,930,typhoon,North Luzon
+VANESSA,1994,July,7,40,990,tropical storm,South Luzon
+WALT,1994,July,7,100,915,super typhoon,North Luzon
+ZEKE,1994,July,7,,,unknown,Visayas
+YUNYA,1994,July,7,45,990,tropical storm,North Luzon
+BRENDAN,1994,July,7,35,994,tropical storm,North Luzon
+CAITLIN,1994,July,7,45,990,tropical storm,North Luzon
+DOUG,1994,August,8,100,925,super typhoon,North Luzon
+FRED,1994,August,8,100,925,super typhoon,North Luzon
+HARRY,1994,August,8,35,998,tropical storm,North Luzon
+GLADYS,1994,August,8,80,955,typhoon,North Luzon
+JOEL,1994,September,9,,,unknown,Visayas
+LUKE,1994,September,9,40,994,tropical storm,North Luzon
+UNNAMED,1994,September,9,,,unknown,Visayas
+ORCHID,1994,September,9,100,925,super typhoon,North Luzon
+SETH,1994,October,10,110,910,super typhoon,North Luzon
+TERESA,1994,October,10,80,955,typhoon,South Luzon
+VERNE,1994,October,10,80,950,typhoon,North Luzon
+ZELDA,1994,November,11,100,925,super typhoon,North Luzon
+AXEL,1994,December,12,85,950,typhoon,Visayas
+BOBBIE,1994,December,12,,1002,unknown,North Luzon
+DEANNA,1995,May,5,40,996,tropical storm,South Luzon
+FAYE,1995,July,7,55,975,tropical storm,North Luzon
+GARY,1995,July,7,55,980,tropical storm,North Luzon
+UNNAMED,1995,July,7,,,unknown,North Luzon
+HELEN,1995,August,8,50,985,tropical storm,North Luzon
+IRVING,1995,August,8,,,unknown,Visayas
+JANIS,1995,August,8,40,998,tropical storm,North Luzon
+UNNAMED,1995,August,8,,,unknown,North Luzon
+LOIS,1995,August,8,,998,unknown,North Luzon
+KENT,1995,August,8,85,945,typhoon,North Luzon
+NINA,1995,September,9,35,996,tropical storm,North Luzon
+UNNAMED,1995,September,9,,,unknown,Mindanao
+POLLY,1995,September,9,45,990,tropical storm,North Luzon
+RYAN,1995,September,9,85,940,typhoon,North Luzon
+UNNAMED,1995,September,9,,,unknown,Mindanao
+SIBYL,1995,September,9,50,985,tropical storm,Visayas
+UNNAMED,1995,October,10,,,unknown,Visayas
+TED,1995,October,10,,1004,unknown,Mindanao
+VAL,1995,October,10,,,unknown,North Luzon
+WARD,1995,October,10,85,940,typhoon,North Luzon
+YVETTE,1995,October,10,35,998,tropical storm,South Luzon
+ZACK,1995,October,10,75,965,typhoon,South Luzon
+ANGELA,1995,October,10,115,910,super typhoon,South Luzon
+UNNAMED,1995,November,11,,,unknown,Mindanao
+DAN,1995,December,12,55,985,tropical storm,Visayas
+UNNAMED,1996,February,2,35,998,tropical storm,Visayas
+UNNAMED,1996,February,2,,,unknown,Mindanao
+ANN,1996,April,4,35,1000,tropical storm,Visayas
+BART,1996,May,5,95,930,typhoon,North Luzon
+CAM,1996,May,5,40,994,tropical storm,North Luzon
+EVE,1996,July,7,85,940,typhoon,North Luzon
+FRANKIE,1996,July,7,,1000,unknown,North Luzon
+GLORIA,1996,July,7,65,965,typhoon,North Luzon
+HERB,1996,July,7,95,925,typhoon,North Luzon
+KIRK,1996,August,8,70,965,typhoon,North Luzon
+LISA,1996,August,8,40,996,tropical storm,North Luzon
+NIKI,1996,August,8,55,980,tropical storm,North Luzon
+SALLY,1996,September,9,85,940,typhoon,North Luzon
+UNNAMED,1996,September,9,,,unknown,South Luzon
+VIOLET,1996,September,9,90,935,typhoon,North Luzon
+ZANE,1996,September,9,80,955,typhoon,North Luzon
+BETH,1996,October,10,,,unknown,Visayas
+ABEL:BETH,1996,October,10,60,975,tropical storm,North Luzon
+UNNAMED,1996,October,10,,,unknown,Visayas
+UNNAMED,1996,October,10,,,unknown,Visayas
+ERNIE,1996,November,11,,,unknown,Mindanao
+ERNIE,1996,November,11,40,992,tropical storm,North Luzon
+DALE,1996,November,11,90,930,typhoon,North Luzon
+UNNAMED,1996,November,11,,,unknown,South Luzon
+GREG,1996,December,12,,,unknown,Mindanao
+HANNAH,1997,January,1,,,unknown,Mindanao
+LEVI,1997,May,5,40,992,tropical storm,North Luzon
+OPAL,1997,June,6,75,960,typhoon,North Luzon
+PETER,1997,June,6,60,975,tropical storm,North Luzon
+ROSIE,1997,July,7,100,920,super typhoon,North Luzon
+VICTOR,1997,July,7,,1000,unknown,South Luzon
+TINA,1997,July,7,75,960,typhoon,North Luzon
+WINNIE,1997,August,8,85,945,typhoon,North Luzon
+ZITA,1997,August,8,35,992,tropical storm,North Luzon
+AMBER,1997,August,8,80,950,typhoon,North Luzon
+CASS,1997,August,8,45,992,tropical storm,North Luzon
+OLIWA,1997,September,9,85,940,typhoon,North Luzon
+UNNAMED,1997,October,10,,,unknown,North Luzon
+IVAN,1997,October,10,105,905,super typhoon,South Luzon
+LINDA,1997,October,10,,1006,unknown,Visayas
+KEITH,1997,November,11,90,935,typhoon,North Luzon
+MORT,1997,November,11,45,992,tropical storm,Visayas
+PAKA,1997,December,12,90,935,typhoon,North Luzon
+UNNAMED,1998,July,7,,,unknown,North Luzon
+NICHOLE,1998,July,7,35,998,tropical storm,North Luzon
+OTTO,1998,August,8,65,970,typhoon,North Luzon
+PENNY,1998,August,8,45,990,tropical storm,North Luzon
+UNNAMED,1998,August,8,,,unknown,North Luzon
+REX,1998,August,8,45,985,tropical storm,North Luzon
+UNNAMED,1998,August,8,,,unknown,North Luzon
+UNNAMED,1998,September,9,,,unknown,North Luzon
+TODD,1998,September,9,75,955,typhoon,North Luzon
+VICKI,1998,September,9,60,975,tropical storm,North Luzon
+YANNI,1998,September,9,45,985,tropical storm,North Luzon
+UNNAMED,1998,October,10,,,unknown,North Luzon
+ZEB,1998,October,10,110,900,super typhoon,North Luzon
+UNNAMED,1998,October,10,,,unknown,North Luzon
+BABS,1998,October,10,85,940,typhoon,Visayas
+CHIP,1998,November,11,,,unknown,Visayas
+DAWN,1998,November,11,,1002,unknown,Visayas
+ELVIS,1998,November,11,,1000,unknown,Visayas
+FAITH,1998,December,12,65,970,typhoon,Visayas
+UNNAMED,1998,December,12,,,unknown,Visayas
+UNNAMED,1998,December,12,,,unknown,North Luzon
+IRIS,1999,February,2,,,unknown,Visayas
+UNNAMED,1999,April,4,,,unknown,Visayas
+KATE,1999,April,4,55,980,tropical storm,North Luzon
+LEO,1999,April,4,65,970,typhoon,North Luzon
+MAGGIE,1999,May,5,75,955,typhoon,North Luzon
+UNNAMED,1999,June,6,,,unknown,South Luzon
+UNNAMED,1999,July,7,,,unknown,North Luzon
+NEIL,1999,July,7,40,985,tropical storm,North Luzon
+UNNAMED,1999,July,7,35,990,tropical storm,North Luzon
+OLGA,1999,July,7,55,980,tropical storm,North Luzon
+RACHEL,1999,August,8,,994,unknown,North Luzon
+SAM,1999,August,8,55,980,tropical storm,North Luzon
+WENDY,1999,August,8,35,996,tropical storm,North Luzon
+YORK,1999,September,9,55,980,tropical storm,North Luzon
+BART,1999,September,9,80,940,typhoon,North Luzon
+CAM,1999,September,9,45,992,tropical storm,North Luzon
+DAN,1999,October,10,80,955,typhoon,North Luzon
+EVE,1999,October,10,40,994,tropical storm,North Luzon
+FRANKIE,1999,November,11,,,unknown,Visayas
+GLORIA,1999,November,11,50,980,tropical storm,North Luzon
+UNNAMED,1999,November,11,,,unknown,Visayas
+UNNAMED,1999,December,12,,,unknown,Mindanao
+DAMREY,2000,May,5,90,935,typhoon,North Luzon
+LONGWANG,2000,May,5,45,990,tropical storm,North Luzon
+UNNAMED,2000,May,5,,,unknown,North Luzon
+UNNAMED,2000,May,5,,,unknown,Visayas
+UNNAMED,2000,June,6,,,unknown,North Luzon
+KIROGI,2000,July,7,85,940,typhoon,North Luzon
+KAI-TAK,2000,July,7,75,960,typhoon,North Luzon
+UNNAMED,2000,July,7,,,unknown,Visayas
+UNNAMED,2000,July,7,,,unknown,South Luzon
+BOLAVEN,2000,July,7,,994,unknown,Visayas
+KAEMI,2000,August,8,,,unknown,Visayas
+BILIS,2000,August,8,110,920,super typhoon,North Luzon
+PRAPIROON,2000,August,8,60,975,tropical storm,North Luzon
+MARIA,2000,August,8,40,985,tropical storm,North Luzon
+WUKONG,2000,September,9,60,975,tropical storm,North Luzon
+BOPHA,2000,September,9,45,988,tropical storm,North Luzon
+SAOMAI,2000,September,9,95,925,typhoon,North Luzon
+YAGI,2000,October,10,70,965,typhoon,North Luzon
+XANGSANE,2000,October,10,75,960,typhoon,North Luzon
+BEBINCA,2000,October,10,60,980,tropical storm,North Luzon
+UNNAMED,2000,November,11,,,unknown,North Luzon
+RUMBIA,2000,November,11,40,990,tropical storm,Mindanao
+RUMBIA,2000,November,11,,,unknown,Mindanao
+SOULIK,2000,December,12,50,985,tropical storm,South Luzon
+UNNAMED,2001,February,2,,,unknown,Mindanao
+UNNAMED,2001,April,4,,,unknown,Mindanao
+CIMARON,2001,May,5,50,985,tropical storm,North Luzon
+CHEBI,2001,June,6,65,965,typhoon,North Luzon
+DURIAN,2001,June,6,,1000,unknown,South Luzon
+UTOR,2001,July,7,60,960,tropical storm,North Luzon
+TRAMI,2001,July,7,40,994,tropical storm,North Luzon
+YUTU,2001,July,7,50,980,tropical storm,North Luzon
+TORAJI,2001,July,7,75,960,typhoon,North Luzon
+UNNAMED,2001,August,8,,,unknown,North Luzon
+USAGI,2001,August,8,,1004,unknown,North Luzon
+UNNAMED,2001,August,8,,,unknown,South Luzon
+PABUK,2001,August,8,,,unknown,Mindanao
+FITOW,2001,August,8,,,unknown,North Luzon
+NARI,2001,September,9,40,990,tropical storm,North Luzon
+LEKIMA,2001,September,9,70,965,typhoon,North Luzon
+HAIYAN,2001,October,10,70,960,typhoon,North Luzon
+LINGLING,2001,November,11,75,955,typhoon,South Luzon
+UNNAMED,2001,November,11,,,unknown,South Luzon
+UNNAMED,2001,November,11,,,unknown,Mindanao
+KAJIKI,2001,December,12,35,996,tropical storm,Visayas
+TAPAH,2002,January,1,40,996,tropical storm,South Luzon
+MITAG,2002,March,3,95,930,typhoon,South Luzon
+UNNAMED,2002,March,3,,,unknown,Mindanao
+UNNAMED,2002,May,5,,,unknown,North Luzon
+NOGURI,2002,June,6,60,975,tropical storm,North Luzon
+RAMMASUN,2002,June,6,85,945,typhoon,North Luzon
+CHATAAN,2002,July,7,95,930,typhoon,North Luzon
+NAKRI,2002,July,7,40,985,tropical storm,North Luzon
+HALONG,2002,July,7,85,945,typhoon,North Luzon
+UNNAMED,2002,July,7,,,unknown,Mindanao
+FUNG-WONG,2002,July,7,70,960,typhoon,North Luzon
+KAMMURI,2002,August,8,55,980,tropical storm,North Luzon
+UNNAMED,2002,August,8,,,unknown,Visayas
+VONGFONG,2002,August,8,,,unknown,South Luzon
+HAGUPIT,2002,September,9,,994,unknown,North Luzon
+KUJIRA,2003,April,4,85,935,typhoon,South Luzon
+UNNAMED,2003,May,5,,,unknown,Mindanao
+LINFA,2003,May,5,55,980,tropical storm,North Luzon
+NANGKA,2003,May,5,50,985,tropical storm,North Luzon
+SOUDELOR,2003,June,6,70,965,typhoon,North Luzon
+KONI,2003,July,7,50,985,tropical storm,North Luzon
+IMBUDO,2003,July,7,90,935,typhoon,Visayas
+MORAKOT,2003,July,7,45,992,tropical storm,North Luzon
+ETAU,2003,August,8,75,955,typhoon,North Luzon
+VAMCO,2003,August,8,35,996,tropical storm,North Luzon
+UNNAMED,2003,August,8,,,unknown,North Luzon
+KROVANH,2003,August,8,65,970,typhoon,North Luzon
+DUJUAN,2003,August,8,80,950,typhoon,North Luzon
+MAEMI,2003,September,9,105,910,super typhoon,North Luzon
+CHOI-WAN,2003,September,9,50,985,tropical storm,North Luzon
+UNNAMED,2003,October,10,,,unknown,North Luzon
+KETSANA,2003,October,10,90,940,typhoon,North Luzon
+UNNAMED,2003,October,10,,,unknown,Visayas
+MELOR,2003,October,10,50,980,tropical storm,North Luzon
+NEPARTAK,2003,November,11,60,975,tropical storm,South Luzon
+LUPIT,2003,November,11,100,915,super typhoon,South Luzon
+UNNAMED,2003,December,12,,,unknown,South Luzon
+UNNAMED,2004,February,2,,,unknown,Visayas
+UNNAMED,2004,March,3,,,unknown,Mindanao
+SUDAL,2004,April,4,90,940,typhoon,Visayas
+NIDA,2004,May,5,95,935,typhoon,Visayas
+OMAIS,2004,May,5,50,985,tropical storm,Visayas
+CONSON,2004,June,6,80,960,typhoon,North Luzon
+CHANTHU,2004,June,6,35,996,tropical storm,Visayas
+DIANMU,2004,June,6,100,915,super typhoon,North Luzon
+MINDULLE,2004,June,6,95,940,typhoon,North Luzon
+KOMPASU,2004,July,7,45,992,tropical storm,North Luzon
+UNNAMED,2004,July,7,,,unknown,North Luzon
+RANANIM,2004,August,8,80,950,typhoon,North Luzon
+MEGI,2004,August,8,45,985,tropical storm,North Luzon
+AERE,2004,August,8,80,955,typhoon,North Luzon
+SONGDA,2004,September,9,95,925,typhoon,North Luzon
+HAIMA,2004,September,9,40,996,tropical storm,North Luzon
+MEARI,2004,September,9,90,940,typhoon,North Luzon
+MA-ON,2004,October,10,100,920,super typhoon,North Luzon
+TOKAGE,2004,October,10,85,940,typhoon,North Luzon
+NOCK-TEN,2004,October,10,85,945,typhoon,North Luzon
+MUIFA,2004,November,11,80,950,typhoon,South Luzon
+MERBOK,2004,November,11,35,1000,tropical storm,South Luzon
+NANMADOL,2004,November,11,90,935,typhoon,Visayas
+TALAS,2004,December,12,35,996,tropical storm,Visayas
+ROKE,2005,March,3,55,980,tropical storm,Visayas
+SONCA,2005,April,4,90,935,typhoon,South Luzon
+NESAT,2005,June,6,95,930,typhoon,South Luzon
+HAITANG,2005,July,7,105,920,super typhoon,North Luzon
+MATSA,2005,July,7,80,955,typhoon,North Luzon
+SANVU,2005,August,8,50,985,tropical storm,North Luzon
+TALIM,2005,August,8,95,925,typhoon,North Luzon
+NABI,2005,September,9,90,935,typhoon,North Luzon
+KHANUN,2005,September,9,85,945,typhoon,North Luzon
+VICENTE,2005,September,9,,1004,unknown,South Luzon
+DAMREY,2005,September,9,55,980,tropical storm,North Luzon
+LONGWANG,2005,September,9,95,930,typhoon,North Luzon
+KIROGI,2005,October,10,100,930,super typhoon,North Luzon
+KAI-TAK,2005,October,10,,1004,unknown,Visayas
+TEMBIN,2005,November,11,35,1002,tropical storm,South Luzon
+BOLAVEN,2005,November,11,55,985,tropical storm,South Luzon
+UNNAMED,2005,December,12,,,unknown,Mindanao
+CHANCHU,2006,May,5,95,930,typhoon,South Luzon
+JELAWAT,2006,June,6,,1002,unknown,Mindanao
+EWINIAR,2006,July,7,100,930,super typhoon,North Luzon
+BILIS,2006,July,7,60,970,tropical storm,North Luzon
+KAEMI,2006,July,7,80,960,typhoon,North Luzon
+PRAPIROON,2006,July,7,55,980,tropical storm,North Luzon
+BOPHA,2006,August,8,55,980,tropical storm,North Luzon
+SAOMAI,2006,August,8,100,930,super typhoon,North Luzon
+SONAMU,2006,August,8,35,992,tropical storm,North Luzon
+UNNAMED,2006,September,9,,,unknown,North Luzon
+SHANSHAN,2006,September,9,110,919,super typhoon,North Luzon
+UNNAMED,2006,September,9,,,unknown,South Luzon
+XANGSANE,2006,September,9,85,940,typhoon,Visayas
+BEBINCA,2006,October,10,50,980,tropical storm,North Luzon
+CIMARON,2006,October,10,100,920,super typhoon,North Luzon
+CHEBI,2006,November,11,100,925,super typhoon,North Luzon
+DURIAN,2006,November,11,105,915,super typhoon,South Luzon
+UTOR,2006,December,12,75,955,typhoon,Visayas
+TRAMI,2006,December,12,35,1000,tropical storm,South Luzon
+YUTU,2007,May,5,90,945,typhoon,North Luzon
+MAN-YI,2007,July,7,95,930,typhoon,North Luzon
+UNNAMED,2007,July,7,,,unknown,Visayas
+PABUK,2007,August,8,65,975,typhoon,North Luzon
+WUTIP,2007,August,8,35,990,tropical storm,North Luzon
+SEPAT,2007,August,8,110,910,super typhoon,North Luzon
+NARI,2007,September,9,80,950,typhoon,North Luzon
+WIPHA,2007,September,9,100,925,super typhoon,North Luzon
+FRANCISCO,2007,September,9,,992,unknown,North Luzon
+LEKIMA,2007,September,9,35,994,tropical storm,South Luzon
+KROSA,2007,October,10,105,925,super typhoon,North Luzon
+FAXAI,2007,October,10,50,985,tropical storm,North Luzon
+PEIPAH,2007,November,11,70,970,typhoon,North Luzon
+HAGIBIS,2007,November,11,45,990,tropical storm,Visayas
+MITAG,2007,November,11,80,955,typhoon,South Luzon
+UNNAMED,2007,November,11,,,unknown,South Luzon
+UNNAMED,2008,January,1,,,unknown,Visayas
+NEOGURI,2008,April,4,40,996,tropical storm,Visayas
+RAMMASUN,2008,May,5,105,915,super typhoon,North Luzon
+MATMO,2008,May,5,45,994,tropical storm,North Luzon
+HALONG,2008,May,5,60,975,tropical storm,South Luzon
+NAKRI,2008,May,5,100,930,super typhoon,North Luzon
+FENGSHEN,2008,June,6,90,945,typhoon,Visayas
+KALMAEGI,2008,July,7,65,970,typhoon,North Luzon
+FUNG-WONG,2008,July,7,75,960,typhoon,North Luzon
+KAMMURI,2008,August,8,40,985,tropical storm,North Luzon
+UNNAMED,2008,August,8,,,unknown,North Luzon
+VONGFONG,2008,August,8,,1004,unknown,North Luzon
+NURI,2008,August,8,75,955,typhoon,North Luzon
+UNNAMED,2008,August,8,,,unknown,Visayas
+SINLAKU,2008,September,9,100,935,super typhoon,North Luzon
+HAGUPIT,2008,September,9,85,945,typhoon,North Luzon
+JANGMI,2008,September,9,115,905,super typhoon,North Luzon
+HIGOS,2008,September,9,35,996,tropical storm,South Luzon
+MAYSAK,2008,November,11,50,985,tropical storm,North Luzon
+NOUL,2008,November,11,,1002,unknown,Mindanao
+DOLPHIN,2008,December,12,65,970,typhoon,South Luzon
+KUJIRA,2009,April,4,85,940,typhoon,North Luzon
+CHAN-HOM,2009,May,5,65,975,typhoon,South Luzon
+LINFA,2009,June,6,60,975,tropical storm,North Luzon
+NANGKA,2009,June,6,40,994,tropical storm,Visayas
+SOUDELOR,2009,July,7,35,994,tropical storm,North Luzon
+UNNAMED,2009,July,7,,,unknown,North Luzon
+MOLAVE,2009,July,7,65,975,typhoon,North Luzon
+GONI,2009,July,7,35,992,tropical storm,North Luzon
+MORAKOT,2009,August,8,75,945,typhoon,North Luzon
+DUJUAN,2009,September,9,50,980,tropical storm,North Luzon
+MUJIGAE,2009,September,9,35,998,tropical storm,North Luzon
+KOPPU,2009,September,9,55,985,tropical storm,North Luzon
+KETSANA,2009,September,9,50,985,tropical storm,South Luzon
+PARMA,2009,September,9,100,930,super typhoon,Visayas
+MELOR,2009,October,10,105,915,super typhoon,North Luzon
+LUPIT,2009,October,10,95,930,typhoon,North Luzon
+MIRINAE,2009,October,10,80,955,typhoon,North Luzon
+UNNAMED,2009,October,10,,,unknown,South Luzon
+UNNAMED,2009,November,11,,,unknown,Mindanao
+NIDA,2009,December,12,45,990,tropical storm,North Luzon
+OMAIS,2010,March,3,35,998,tropical storm,South Luzon
+CONSON,2010,July,7,65,975,typhoon,South Luzon
+CHANTHU,2010,July,7,40,994,tropical storm,North Luzon
+DIANMU,2010,August,8,45,990,tropical storm,North Luzon
+MINDULLE,2010,August,8,,1002,unknown,North Luzon
+LIONROCK,2010,August,8,50,985,tropical storm,North Luzon
+NAMTHEUN,2010,August,8,,,unknown,North Luzon
+KOMPASU,2010,August,8,75,965,typhoon,North Luzon
+MALOU,2010,September,9,35,1000,tropical storm,North Luzon
+MERANTI,2010,September,9,55,985,tropical storm,North Luzon
+FANAPI,2010,September,9,95,930,typhoon,North Luzon
+MEGI,2010,October,10,125,885,super typhoon,North Luzon
+CHABA,2010,October,10,95,930,typhoon,North Luzon
+UNNAMED,2011,April,4,,,unknown,Visayas
+AERE,2011,May,5,40,992,tropical storm,South Luzon
+SONGDA,2011,May,5,105,920,super typhoon,South Luzon
+UNNAMED,2011,May,5,,,unknown,North Luzon
+SARIKA,2011,June,6,40,996,tropical storm,North Luzon
+HAIMA,2011,June,6,35,994,tropical storm,North Luzon
+MEARI,2011,June,6,60,975,tropical storm,North Luzon
+TOKAGE,2011,July,7,35,1000,tropical storm,South Luzon
+MA-ON,2011,July,7,85,940,typhoon,North Luzon
+NOCK-TEN,2011,July,7,50,985,tropical storm,North Luzon
+MUIFA,2011,July,7,95,930,typhoon,North Luzon
+NANMADOL,2011,August,8,100,925,super typhoon,North Luzon
+KULAP,2011,September,9,35,1000,tropical storm,North Luzon
+ROKE,2011,September,9,60,975,tropical storm,North Luzon
+NESAT,2011,September,9,80,950,typhoon,North Luzon
+NALGAE,2011,September,9,95,935,typhoon,North Luzon
+BANYAN,2011,October,10,35,1002,tropical storm,Mindanao
+UNNAMED,2011,November,11,,,unknown,North Luzon
+UNNAMED,2011,December,12,,,unknown,Visayas
+WASHI,2011,December,12,50,992,tropical storm,Mindanao
+UNNAMED,2012,February,2,,,unknown,Mindanao
+PAKHAR,2012,March,3,,1008,unknown,Visayas
+MAWAR,2012,May,5,75,960,typhoon,North Luzon
+GUCHOL,2012,June,6,100,930,super typhoon,South Luzon
+TALIM,2012,June,6,50,985,tropical storm,North Luzon
+DOKSURI,2012,June,6,40,992,tropical storm,North Luzon
+KHANUN,2012,July,7,35,1002,tropical storm,North Luzon
+VICENTE,2012,July,7,50,985,tropical storm,North Luzon
+SAOLA,2012,July,7,70,960,typhoon,North Luzon
+HAIKUI,2012,August,8,35,990,tropical storm,North Luzon
+KAI-TAK,2012,August,8,60,975,tropical storm,North Luzon
+TEMBIN,2012,August,8,80,950,typhoon,North Luzon
+BOLAVEN,2012,August,8,100,910,super typhoon,North Luzon
+SANBA,2012,September,9,110,900,super typhoon,North Luzon
+JELAWAT,2012,September,9,110,905,super typhoon,South Luzon
+GAEMI,2012,October,10,50,990,tropical storm,South Luzon
+PRAPIROON,2012,October,10,90,940,typhoon,North Luzon
+SON-TINH,2012,October,10,45,990,tropical storm,South Luzon
+UNNAMED,2012,November,11,,,unknown,Mindanao
+BOPHA,2012,December,12,100,930,super typhoon,Mindanao
+WUKONG,2012,December,12,40,1000,tropical storm,Visayas
+SONAMU,2013,January,1,40,998,tropical storm,Mindanao
+SHANSHAN,2013,February,2,,1002,unknown,Mindanao
+YAGI,2013,June,6,45,990,tropical storm,North Luzon
+LEEPI,2013,June,6,40,994,tropical storm,North Luzon
+BEBINCA,2013,June,6,35,996,tropical storm,North Luzon
+RUMBIA,2013,June,6,45,990,tropical storm,North Luzon
+SOULIK,2013,July,7,100,925,super typhoon,North Luzon
+CIMARON,2013,July,7,40,1000,tropical storm,North Luzon
+JEBI,2013,July,7,35,998,tropical storm,South Luzon
+MANGKHUT,2013,August,8,,1004,unknown,Visayas
+UTOR,2013,August,8,105,925,super typhoon,South Luzon
+TRAMI,2013,August,8,60,965,tropical storm,North Luzon
+KONG-REY,2013,August,8,55,980,tropical storm,North Luzon
+TORAJI,2013,August,8,,1004,unknown,North Luzon
+USAGI,2013,September,9,110,910,super typhoon,North Luzon
+WUTIP,2013,September,9,35,1000,tropical storm,North Luzon
+FITOW,2013,September,9,75,960,typhoon,North Luzon
+DANAS,2013,October,10,85,940,typhoon,North Luzon
+NARI,2013,October,10,75,965,typhoon,South Luzon
+WIPHA,2013,October,10,80,940,typhoon,North Luzon
+FRANCISCO,2013,October,10,85,945,typhoon,North Luzon
+KROSA,2013,October,10,75,970,typhoon,North Luzon
+UNNAMED,2013,November,11,,,unknown,Mindanao
+HAIYAN,2013,November,11,125,895,super typhoon,Visayas
+PODUL,2013,November,11,,1000,unknown,Mindanao
+LINGLING,2014,January,1,35,1002,tropical storm,Visayas
+KAJIKI,2014,January,1,35,1000,tropical storm,Visayas
+UNNAMED,2014,March,3,,,unknown,Mindanao
+PEIPAH,2014,April,4,,1002,unknown,Mindanao
+MITAG,2014,June,6,40,994,tropical storm,North Luzon
+HAGIBIS,2014,June,6,35,996,tropical storm,North Luzon
+NEOGURI,2014,July,7,100,930,super typhoon,North Luzon
+RAMMASUN,2014,July,7,85,945,typhoon,South Luzon
+MATMO,2014,July,7,70,965,typhoon,North Luzon
+NAKRI,2014,July,7,40,990,tropical storm,North Luzon
+HALONG,2014,August,8,105,920,super typhoon,South Luzon
+UNNAMED,2014,August,8,,,unknown,North Luzon
+FENGSHEN,2014,September,9,,1004,unknown,North Luzon
+UNNAMED,2014,September,9,,,unknown,South Luzon
+KALMAEGI,2014,September,9,65,970,typhoon,South Luzon
+FUNG-WONG,2014,September,9,45,985,tropical storm,North Luzon
+PHANFONE,2014,October,10,95,935,typhoon,North Luzon
+VONGFONG,2014,October,10,115,900,super typhoon,North Luzon
+NURI,2014,October,10,110,910,super typhoon,North Luzon
+SINLAKU,2014,November,11,40,996,tropical storm,Visayas
+HAGUPIT,2014,December,12,115,905,super typhoon,Visayas
+JANGMI,2014,December,12,40,996,tropical storm,Visayas
+MEKKHALA,2015,January,1,60,975,tropical storm,Visayas
+BAVI,2015,March,3,,1000,unknown,South Luzon
+MAYSAK,2015,April,4,105,910,super typhoon,Visayas
+NOUL,2015,May,5,110,920,super typhoon,North Luzon
+LINFA,2015,July,7,50,980,tropical storm,North Luzon
+CHAN-HOM,2015,July,7,85,940,typhoon,North Luzon
+UNNAMED,2015,July,7,,,unknown,North Luzon
+HALOLA,2015,July,7,75,965,typhoon,North Luzon
+SOUDELOR,2015,August,8,95,930,typhoon,North Luzon
+GONI,2015,August,8,95,935,typhoon,North Luzon
+DUJUAN,2015,September,9,110,925,super typhoon,North Luzon
+MUJIGAE,2015,September,9,55,985,tropical storm,North Luzon
+KOPPU,2015,October,10,100,925,super typhoon,North Luzon
+IN-FA,2015,November,11,85,945,typhoon,South Luzon
+MELOR,2015,December,12,95,935,typhoon,Visayas
+UNNAMED,2015,December,12,,,unknown,Mindanao
+NEPARTAK,2016,July,7,110,900,super typhoon,North Luzon
+UNNAMED,2016,July,7,,,unknown,North Luzon
+MIRINAE,2016,July,7,,,unknown,North Luzon
+NIDA,2016,July,7,60,975,tropical storm,North Luzon
+DIANMU,2016,August,8,,996,unknown,North Luzon
+LIONROCK,2016,August,8,85,945,typhoon,North Luzon
+NAMTHEUN,2016,August,8,55,985,tropical storm,North Luzon
+MALOU,2016,September,9,,1006,unknown,North Luzon
+MERANTI,2016,September,9,120,890,super typhoon,North Luzon
+MALAKAS,2016,September,9,95,930,typhoon,North Luzon
+MEGI,2016,September,9,85,945,typhoon,North Luzon
+CHABA,2016,October,10,110,915,super typhoon,North Luzon
+AERE,2016,October,10,60,975,tropical storm,North Luzon
+SARIKA,2016,October,10,95,935,typhoon,South Luzon
+HAIMA,2016,October,10,115,900,super typhoon,North Luzon
+TOKAGE,2016,November,11,50,992,tropical storm,South Luzon
+NOCK-TEN,2016,December,12,105,915,super typhoon,South Luzon
+UNNAMED,2017,January,1,,,unknown,Mindanao
+UNNAMED,2017,April,4,,,unknown,Visayas
+MUIFA,2017,April,4,35,1002,tropical storm,South Luzon
+MERBOK,2017,June,6,45,994,tropical storm,North Luzon
+NANMADOL,2017,July,7,50,990,tropical storm,North Luzon
+SONCA,2017,July,7,,,unknown,North Luzon
+ROKE,2017,July,7,35,1002,tropical storm,North Luzon
+NESAT,2017,July,7,80,960,typhoon,North Luzon
+HAITANG,2017,July,7,45,985,tropical storm,North Luzon
+HATO,2017,August,8,65,970,typhoon,North Luzon
+PAKHAR,2017,August,8,45,992,tropical storm,North Luzon
+MAWAR,2017,August,8,50,990,tropical storm,North Luzon
+GUCHOL,2017,September,9,35,1000,tropical storm,North Luzon
+DOKSURI,2017,September,9,40,996,tropical storm,South Luzon
+TALIM,2017,September,9,80,955,typhoon,North Luzon
+UNNAMED,2017,September,9,,,unknown,North Luzon
+KHANUN,2017,October,10,70,960,typhoon,North Luzon
+LAN,2017,October,10,95,925,typhoon,North Luzon
+UNNAMED,2017,October,10,,,unknown,Visayas
+SAOLA,2017,October,10,60,975,tropical storm,North Luzon
+DAMREY,2017,October,10,40,994,tropical storm,Visayas
+HAIKUI,2017,November,11,40,998,tropical storm,North Luzon
+KIROGI,2017,November,11,,1002,unknown,Mindanao
+KAI-TAK,2017,December,12,40,994,tropical storm,Visayas
+TEMBIN,2017,December,12,65,975,typhoon,Mindanao
+BOLAVEN,2018,December,12,35,1002,tropical storm,Visayas
+SANBA,2018,February,2,35,1000,tropical storm,Mindanao
+JELAWAT,2018,March,3,35,1000,tropical storm,Visayas
+MALIKSI,2018,June,6,55,975,tropical storm,North Luzon
+EWINIAR,2018,June,6,,998,unknown,North Luzon
+UNNAMED,2018,June,6,,,unknown,North Luzon
+GAEMI,2018,June,6,35,994,tropical storm,North Luzon
+PRAPIROON,2018,June,6,55,980,tropical storm,North Luzon
+MARIA,2018,July,7,105,915,super typhoon,North Luzon
+SON-TINH,2018,July,7,35,996,tropical storm,North Luzon
+AMPIL,2018,July,7,50,985,tropical storm,North Luzon
+UNNAMED,2018,July,7,,,unknown,North Luzon
+YAGI,2018,August,8,40,990,tropical storm,North Luzon
+RUMBIA,2018,August,8,,998,unknown,North Luzon
+UNNAMED,2018,August,8,,,unknown,North Luzon
+JEBI,2018,September,9,95,935,typhoon,North Luzon
+BARIJAT,2018,September,9,40,998,tropical storm,North Luzon
+MANGKHUT,2018,September,9,110,905,super typhoon,South Luzon
+TRAMI,2018,September,9,105,915,super typhoon,North Luzon
+KONG-REY,2018,October,10,115,900,super typhoon,North Luzon
+YUTU,2018,October,10,105,915,super typhoon,North Luzon
+USAGI,2018,November,11,35,1002,tropical storm,Visayas
+MAN-YI,2018,November,11,50,992,tropical storm,North Luzon
+UNNAMED,2018,December,12,,,unknown,Visayas
+PABUK,2018,December,12,,,unknown,Mindanao
+UNNAMED,2019,January,1,,,unknown,Mindanao
+WUTIP,2019,February,2,,1008,unknown,North Luzon
+UNNAMED,2019,March,3,,,unknown,Mindanao
+SEPAT,2019,June,6,,1004,unknown,North Luzon
+UNNAMED,2019,June,6,,,unknown,Visayas
+DANAS,2019,July,7,40,990,tropical storm,North Luzon
+WIPHA,2019,July,7,,998,unknown,South Luzon
+LEKIMA,2019,August,8,105,925,super typhoon,North Luzon
+BAILU,2019,August,8,50,985,tropical storm,North Luzon
+PODUL,2019,August,8,40,996,tropical storm,North Luzon
+KAJIKI,2019,August,8,,1000,unknown,North Luzon
+LINGLING,2019,August,8,95,940,typhoon,North Luzon
+UNNAMED,2019,September,9,,,unknown,North Luzon
+TAPAH,2019,September,9,65,970,typhoon,North Luzon
+MITAG,2019,September,9,75,965,typhoon,North Luzon
+NEOGURI,2019,October,10,75,970,typhoon,North Luzon
+BULBUL:MATMO,2019,October,10,,1002,unknown,Visayas
+NAKRI,2019,November,11,65,975,typhoon,Visayas
+KALMAEGI,2019,November,11,70,975,typhoon,North Luzon
+FUNG-WONG,2019,November,11,55,990,tropical storm,North Luzon
+KAMMURI,2019,November,11,90,950,typhoon,Visayas
+PHANFONE,2019,December,12,80,970,typhoon,Visayas
+VONGFONG,2020,May,5,85,960,typhoon,Visayas
+NURI,2020,June,6,40,996,tropical storm,North Luzon
+UNNAMED,2020,July,7,,,unknown,North Luzon
+SINLAKU,2020,July,7,,,unknown,South Luzon
+HAGUPIT,2020,July,7,60,985,tropical storm,North Luzon
+JANGMI,2020,August,8,40,996,tropical storm,North Luzon
+MEKKHALA,2020,August,8,50,992,tropical storm,North Luzon
+UNNAMED,2020,August,8,,,unknown,North Luzon
+HIGOS,2020,August,8,35,1000,tropical storm,North Luzon
+BAVI,2020,August,8,55,990,tropical storm,North Luzon
+MAYSAK,2020,August,8,85,950,typhoon,North Luzon
+HAISHEN,2020,September,9,105,910,super typhoon,North Luzon
+NOUL,2020,September,9,40,994,tropical storm,South Luzon
+DOLPHIN,2020,September,9,40,996,tropical storm,North Luzon
+LINFA,2020,October,10,,1004,unknown,South Luzon
+NANGKA,2020,October,10,35,998,tropical storm,North Luzon
+UNNAMED,2020,October,10,,,unknown,Visayas
+SAUDEL,2020,October,10,65,975,typhoon,North Luzon
+MOLAVE,2020,October,10,80,955,typhoon,South Luzon
+GONI,2020,October,10,120,905,super typhoon,South Luzon
+ATSANI,2020,November,11,50,992,tropical storm,North Luzon
+ETAU,2020,November,11,35,998,tropical storm,Visayas
+VAMCO,2020,November,11,75,965,typhoon,South Luzon
+KROVANH,2020,December,12,35,1000,tropical storm,Visayas
+DUJUAN,2021,February,2,40,996,tropical storm,Mindanao
+SURIGAE,2021,April,4,120,895,super typhoon,Visayas
+UNNAMED,2021,May,5,,,unknown,Mindanao
+CHOI-WAN,2021,May,5,40,998,tropical storm,Visayas
+KOGUMA,2021,June,6,,,unknown,North Luzon
+UNNAMED,2021,July,7,,,unknown,South Luzon
+UNNAMED,2021,July,7,,,unknown,South Luzon
+IN-FA,2021,July,7,85,950,typhoon,North Luzon
+CEMPAKA,2021,July,7,,1002,unknown,North Luzon
+MIRINAE,2021,August,8,,998,unknown,North Luzon
+LUPIT,2021,August,8,40,990,tropical storm,North Luzon
+OMAIS,2021,August,8,45,994,tropical storm,North Luzon
+CONSON,2021,September,9,50,992,tropical storm,Visayas
+CHANTHU,2021,September,9,115,905,super typhoon,North Luzon
+DIANMU,2021,September,9,,1006,unknown,Visayas
+LIONROCK,2021,October,10,,1002,unknown,Mindanao
+KOMPASU,2021,October,10,55,975,tropical storm,North Luzon
+UNNAMED,2021,October,10,,,unknown,Mindanao
+RAI,2021,December,12,105,915,super typhoon,Visayas
+UNNAMED,2022,March,3,,,unknown,Visayas
+MEGI,2022,April,4,40,996,tropical storm,Visayas
+MALAKAS,2022,April,4,65,975,typhoon,South Luzon
+CHABA,2022,June,6,45,990,tropical storm,North Luzon
+AERE,2022,June,6,40,998,tropical storm,North Luzon
+TRASES,2022,July,7,,998,unknown,North Luzon
+UNNAMED,2022,August,8,,,unknown,North Luzon
+MA-ON,2022,August,8,55,985,tropical storm,North Luzon
+UNNAMED,2022,August,8,,,unknown,North Luzon
+HINNAMNOR,2022,August,8,100,925,super typhoon,North Luzon
+MUIFA,2022,September,9,85,950,typhoon,North Luzon
+NANMADOL,2022,September,9,95,925,typhoon,North Luzon
+NORU,2022,September,9,95,940,typhoon,South Luzon
+ROKE,2022,September,9,45,994,tropical storm,North Luzon
+SONCA,2022,October,10,,,unknown,Visayas
+NESAT,2022,October,10,75,965,typhoon,North Luzon
+UNNAMED,2022,October,10,,,unknown,North Luzon
+NALGAE,2022,October,10,60,975,tropical storm,North Luzon
+BANYAN,2022,October,10,40,1002,tropical storm,Mindanao
+PAKHAR,2022,December,12,40,998,tropical storm,North Luzon
+UNNAMED,2023,April,4,,,unknown,South Luzon
+MAWAR,2023,May,5,115,900,super typhoon,North Luzon
+GUCHOL,2023,June,6,80,960,typhoon,North Luzon
+TALIM,2023,July,7,50,980,tropical storm,North Luzon
+DOKSURI,2023,July,7,100,925,super typhoon,North Luzon
+KHANUN,2023,July,7,95,930,typhoon,North Luzon
+SAOLA,2023,August,8,105,920,super typhoon,North Luzon
+HAIKUI,2023,August,8,85,945,typhoon,North Luzon
+YUN-YEUNG,2023,September,9,35,1000,tropical storm,North Luzon
+UNNAMED,2023,September,9,,,unknown,South Luzon
+KOINU,2023,September,9,90,940,typhoon,North Luzon
+UNNAMED,2023,November,11,,,unknown,Mindanao
+JELAWAT,2023,December,12,35,1002,tropical storm,Mindanao
+EWINIAR,2024,May,5,75,970,typhoon,South Luzon
+MALIKSI,2024,June,6,,1002,unknown,North Luzon
+PRAPIROON,2024,July,7,,,unknown,Mindanao
+GAEMI,2024,July,7,90,935,typhoon,North Luzon
+AMPIL,2024,August,8,,1002,unknown,North Luzon
+JONGDARI,2024,August,8,35,998,tropical storm,North Luzon
+YAGI,2024,August,8,105,915,super typhoon,North Luzon
+BEBINCA,2024,September,9,45,990,tropical storm,North Luzon
+SOULIK,2024,September,9,,996,unknown,North Luzon
+PULASAN,2024,September,9,45,992,tropical storm,North Luzon
+UNNAMED,2024,September,9,,,unknown,North Luzon
+KRATHON,2024,September,9,105,920,super typhoon,North Luzon
+TRAMI,2024,October,10,50,985,tropical storm,South Luzon
+KONG-REY,2024,October,10,100,925,super typhoon,North Luzon
+YINXING,2024,November,11,100,945,super typhoon,North Luzon
+TORAJI,2024,November,11,70,980,typhoon,South Luzon
+USAGI,2024,November,11,95,940,typhoon,North Luzon
+MAN-YI,2024,November,11,105,920,super typhoon,Visayas
+PABUK,2024,December,12,,1004,unknown,Visayas
