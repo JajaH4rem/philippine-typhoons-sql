@@ -143,9 +143,6 @@ WHERE year != 2013;
 | 2013         | 25     | 67.3           |
 | typical year | 21.5   | 69.1           |
 
-2013 had slightly more storms than a typical year and a slightly lower average
-wind speed.
-
 But two averages are not enough to say whether 2013 was normal. A difference of
 3.5 storms only means something if I know how much the yearly count usually
 moves. So I checked the range:
@@ -247,10 +244,10 @@ ORDER BY avg_wind;
 
 ![Storms with and without a wind reading, by region](images/missing-wind-by-region.png)
 
-**Mindanao's average of 52.3 kts comes from only 13 storms, not 72.**
-
-`AVG()` skips empty values, so the count and the average in the same row
-describe different groups of storms.
+52.3, if we check the table honestly, is not reliable. The table has complete
+rows, but each row's data can have a non-existing value (or a NULL), which means
+our SQL can be honest, but what we get is not honest. Out of 72 rows, 59 have no
+record of wind knots.
 
 Earlier I said "Mindanao gets the weakest storms." I had to take that back.
 Two things could explain the low average, and my query cannot tell which:
@@ -259,7 +256,7 @@ Two things could explain the low average, and my query cannot tell which:
 2. Mindanao's storms were measured less often, so the 13 that were measured
    are not a fair sample.
 
-Next, the same check over time:
+The same check over time:
 
 ```sql
 SELECT year/10*10 AS decade,
@@ -287,11 +284,6 @@ decade is missing about the same amount, the gaps affect them equally and the
 comparison holds. Mindanao at 82% against North Luzon at 18% does not compare
 like with like.
 
-52.3, if we check the table honestly, is not reliable. The table has complete
-rows, but each row's data can have a non-existing value (or a NULL), which means
-our SQL can be honest, but what we get is not honest. Out of 72 rows, 59 have no
-record of wind knots.
-
 This is also the trigger point of the need to confirm the data before trusting
 the average we get. A number can be correct and still mislead, if what's stored
 in the row is mostly empty.
@@ -302,9 +294,6 @@ in the row is mostly empty.
 
 **Why Mindanao's wind data is missing.** 59 of 72 storms have no reading.
 Finding out why would say whether the low average means anything.
-
-**Charts.** Everything here is a table. A chart would show the Mindanao month
-pattern much faster.
 
 **Statistics.** SQL gave me the numbers. Checking if a difference is real and
 not luck needs statistics, which is outside what SQL covers.
@@ -333,6 +322,3 @@ searching by the familiar name is not possible.
 of their storms have no wind reading yet. Including them would make recent years
 look weaker than they are.
 
-**No test for whether a difference is real.** "Inside the normal range" is based
-on the lowest, highest, and where 2013 ranks. Confirming it properly needs
-statistics, which is outside what SQL covers.
