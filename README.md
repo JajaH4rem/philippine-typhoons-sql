@@ -22,9 +22,10 @@ were built in Power BI from the CSVs in `data/`.
 | `strength`    | text    | super typhoon                |
 | `region`      | text    | Visayas                      |
 
-**Source:** NOAA IBTrACS v04r01, filtered to storms that passed through
-Philippine waters. 969 storms, 1980 to 2024. Each storm is labelled with one
-region, based on where it was strongest.
+**Source:** International Best Track Archive for Climate Stewardship (IBTrACS)
+v04r01, from the US National Oceanic and Atmospheric Administration. Filtered to
+storms that passed through Philippine waters. 969 storms, 1980 to 2024. Each
+storm is labelled with one region, based on where it was strongest.
 
 I live in South Luzon, near the sea. Storms are part of life here, and they feel
 like they hit hard when they pass, so this was data I was curious about.
